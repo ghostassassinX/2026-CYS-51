@@ -1,0 +1,11 @@
+# Temporary Microsoft Office files
+~$*
+*.tmp
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# Python / Jupyter Notebook cache
+__pycache__/
+.ipynb_checkpoints/
